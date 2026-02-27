@@ -27,7 +27,18 @@ Pranveer Singh Institute of Technology, Kanpur
 </p>
 
 ---
+## 🚀 Projects
 
+### 🛒 Flipkart Clone Website
+- Built using HTML, CSS, JavaScript
+- Responsive UI similar to Flipkart
+- Product listing & cart interface
+
+### 🌿 Plant Disease Detection (Machine Learning)
+- Detects plant leaf diseases using image processing
+- Implemented using Python & ML algorithms
+- Helps farmers identify crop disease early
+- 
 ## ⚙️ Tools & Technologies
 <p align="center">
 <img src="https://skillicons.dev/icons?i=spring,git,github,vscode,mysql" />
