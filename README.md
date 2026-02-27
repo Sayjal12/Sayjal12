@@ -15,7 +15,14 @@
 - 🎯 Goal: Software Developer / Backend Developer
 
 ---
+---
 
+## 🎓 Education
+**B.Tech – Computer Science and Engineering(Internet of Things)**  
+Pranveer Singh Institute of Technology, Kanpur 
+2022 – 2026
+
+---
 ## 🧠 Languages
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js" />
