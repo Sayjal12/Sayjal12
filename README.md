@@ -1,4 +1,51 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sayjal Srivastava</h1>
+<h3 align="center">Full Stack Java Developer</h3>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500">
+</p>
+
+---
+
+## 🚀 About Me
+- 🌱 Currently learning **Data Structures & Algorithms**
+- 💻 Working on **Java + Spring Boot Projects**
+- 🛒 Built **Flipkart Clone Website**
+- 🌿 Made **Plant Disease Detection ML Project**
+- 🎯 Goal: Software Developer / Backend Developer
+
+---
+
+## 🧠 Languages
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,cpp,html,css,js" />
+</p>
+
+---
+
+## ⚙️ Tools & Technologies
+<p align="center">
+<img src="https://skillicons.dev/icons?i=spring,git,github,vscode,mysql" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Sayjal12&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 Streak Stats
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Sayjal12&theme=tokyonight" />
+</p>
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/
 
 <!--
 **Sayjal12/Sayjal12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
