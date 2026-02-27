@@ -63,9 +63,9 @@
 
 ## 📫 Connect With Me
 <p align="center">
-<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="https://www.linkedin.com/in/sayjal-srivastava-32677a32a"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 <a href="mailto:sayjalsrivastava1492004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-</p>
+</p>>
 <!--
 **Sayjal12/Sayjal12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
