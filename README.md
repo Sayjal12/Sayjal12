@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sayjal Srivastava</h1>
-<h3 align="center">Full Stack Java Developer</h3>
+<h3 align="center">Aspiring Full Stack Developer</h3>
 
 <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500">
@@ -7,41 +7,42 @@
 
 ---
 
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE (Internet of Things) — Pranveer Singh Institute of Technology, Kanpur (2022–2026)
 - 🌱 Currently learning **Data Structures & Algorithms**
-- 💻 Learning Web Development (HTML, CSS, JavaScript)
-- 🛒 Built **Flipkart Clone Website**
-- 🌿 Made **Plant Disease Detection ML Project**
-- 🎯 Goal: Software Developer
----
----
-
-## 🎓 Education
-**B.Tech – Computer Science and Engineering(Internet of Things)**  
-Pranveer Singh Institute of Technology, Kanpur 
-2022 – 2026
+- 💻 Working on ** MySQL**
+- 🧠 Practicing Problem Solving in **Python & C++**
+- 🛒 Built a **Flipkart Clone Website**
+- 🤖 Developed **Plant Disease Detection ML Project**
+- 🎯 Goal: To become a Software Engineer
 
 ---
-## 🧠 Languages
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,cpp,html,css,js" />
-</p>
 
----
 ## 🚀 Projects
 
 ### 🛒 Flipkart Clone Website
-- Built using HTML, CSS, JavaScript
+- Built using **HTML, CSS, JavaScript**
 - Responsive UI similar to Flipkart
-- Product listing & cart interface
+- Product listing and cart interface
 
 ### 🌿 Plant Disease Detection (Machine Learning)
 - Detects plant leaf diseases using image processing
-- Implemented using Python & ML algorithms
-- Helps farmers identify crop disease early
-- 
+- Implemented using **Python & ML algorithms**
+- Helps farmers identify crop diseases early
+
+---
+
+## 🧠 Languages
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js" />
+</p>
+
+---
+
 ## ⚙️ Tools & Technologies
 <p align="center">
-<img src="https://skillicons.dev/icons?i=spring,git,github,vscode,mysql" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
 </p>
 
 ---
@@ -61,8 +62,10 @@ Pranveer Singh Institute of Technology, Kanpur
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/
-
+<p align="center">
+<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="mailto:sayjalsrivastava1492004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+</p>
 <!--
 **Sayjal12/Sayjal12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
