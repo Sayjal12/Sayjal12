@@ -7,13 +7,11 @@
 
 ---
 
-## 🚀 About Me
 - 🌱 Currently learning **Data Structures & Algorithms**
-- 💻 Working on **Java + Spring Boot Projects**
+- 💻 Learning Web Development (HTML, CSS, JavaScript)
 - 🛒 Built **Flipkart Clone Website**
 - 🌿 Made **Plant Disease Detection ML Project**
-- 🎯 Goal: Software Developer / Backend Developer
-
+- 🎯 Goal: Software Developer
 ---
 ---
 
