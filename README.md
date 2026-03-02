@@ -31,6 +31,10 @@
 - Implemented using **Python & ML algorithms**
 - Helps farmers identify crop diseases early
 
+### 🧠 Autism Detection System (Machine Learning)
+- Detects Autism Spectrum Disorder (ASD) in children using image-based deep learning
+- Built and trained a CNN model using Python, TensorFlow
+- Supports early screening and awareness in healthcare
 ---
 
 ## 🧠 Languages
